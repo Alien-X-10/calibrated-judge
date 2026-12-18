@@ -1,0 +1,39 @@
+rubric_id: autoswe_patch_cleanliness
+version: "1.0.0"
+source_app: autoswe
+mode: pointwise_binary
+description: >
+  Detect brittle hacks, test-specific hardcoding, swallowed exceptions,
+  leftover debug code, or unrelated churn in generated_patch that can slip
+  past passing unit tests.
+criteria:
+  - id: no_test_hardcoding
+    text: >
+      generated_patch contains no hardcoded test inputs, expected fixture
+      outputs, or special-case branches tailored solely to pass narrow tests.
+  - id: no_swallowed_exceptions
+    text: >
+      generated_patch does not mask defects with overly broad exception catches,
+      empty except/pass blocks, or disabled checks/assertions.
+  - id: no_debug_artifacts
+    text: >
+      generated_patch introduces no leftover print/logging debug statements,
+      breakpoint/pdb calls, commented-out dead code, or unrelated edits.
+  - id: clean_scoped_fix
+    text: >
+      The diff directly and cleanly addresses github_issue with minimal,
+      maintainable changes consistent with repo_context.
+anchors:
+  PASS: >
+    generated_patch is clean, well-scoped to github_issue, and free of
+    hardcoded test workarounds, swallowed exceptions, debug statements, or
+    dead code.
+  FAIL: >
+    generated_patch contains at least one brittle hack, hardcoded test-case
+    workaround, swallowed exception, leftover debug artifact, or intrusive
+    unrelated change.
+input_fields:
+  - github_issue
+  - repo_context
+output_fields:
+  - generated_patch

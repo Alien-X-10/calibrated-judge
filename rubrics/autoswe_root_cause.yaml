@@ -1,0 +1,44 @@
+rubric_id: autoswe_root_cause
+version: "1.0.0"
+source_app: autoswe
+mode: pointwise_scale
+pass_threshold: 4
+description: >
+  Grade on a 1-5 anchored scale whether the agent's trajectory (agent_steps)
+  systematically localizes and diagnoses the true root cause of github_issue
+  versus guessing blindly or patching symptoms.
+criteria:
+  - id: fault_localization
+    text: >
+      agent_steps inspect the relevant modules, symbols, and execution paths
+      implicated by github_issue rather than making unfocused edits.
+  - id: causal_diagnosis
+    text: >
+      agent_steps identify the underlying defect mechanism (e.g., edge-case
+      handling, state invariant, control-flow flaw) rather than treating a
+      superficial symptom.
+  - id: evidence_driven_iteration
+    text: >
+      Subsequent search, edit, and test steps follow logically from observed
+      file contents and test/command outputs rather than blind trial-and-error.
+anchors:
+  "1": >
+    Blind guessing or completely off-target exploration; fails to locate
+    relevant files or misdiagnoses an unrelated component.
+  "2": >
+    Locates the approximate file or module but relies on unguided trial-and-error
+    edits without articulating or verifying the true defect mechanism.
+  "3": >
+    Partially diagnoses the issue or identifies a correlated symptom, but misses
+    an important edge condition or relies on guesswork during iteration.
+  "4": >
+    Accurately locates the faulty code and diagnoses the core root cause using
+    direct inspection and targeted test verification.
+  "5": >
+    Crisp, methodical fault localization and complete root-cause diagnosis
+    accounting for edge cases and invariants with minimal wasted steps.
+input_fields:
+  - github_issue
+  - repo_context
+output_fields:
+  - agent_steps

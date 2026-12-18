@@ -1,0 +1,36 @@
+rubric_id: omnirag_citations
+version: "1.0.0"
+source_app: omnirag
+mode: pointwise_binary
+description: >
+  Evaluate whether cited source identifiers in citations and inline references
+  in final_answer actually exist in retrieved_chunks and accurately support
+  their attributed claims.
+criteria:
+  - id: citation_existence
+    text: >
+      Every source ID, section header, or chunk reference listed in citations
+      or inline in final_answer exists verbatim in retrieved_chunks.
+  - id: claim_attribution
+    text: >
+      Each cited chunk actually contains and supports the specific claim
+      attributed to it, with no misattributed, swapped, or irrelevant citations.
+  - id: citation_completeness
+    text: >
+      Substantive factual claims in final_answer are accompanied by valid
+      citations unless final_answer explicitly abstains due to missing evidence.
+anchors:
+  PASS: >
+    All cited identifiers exist in retrieved_chunks, each citation accurately
+    supports its attributed claim, and no fabricated or misattributed citations
+    are present.
+  FAIL: >
+    Contains any fabricated chunk/section identifier, misattributed citation
+    whose referenced chunk does not support the claim, or missing citations
+    for substantive factual claims.
+input_fields:
+  - question
+  - retrieved_chunks
+output_fields:
+  - final_answer
+  - citations

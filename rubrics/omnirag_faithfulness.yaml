@@ -1,0 +1,34 @@
+rubric_id: omnirag_faithfulness
+version: "1.0.0"
+source_app: omnirag
+mode: pointwise_binary
+description: >
+  Evaluate whether every factual claim in the RAG system's final_answer is
+  strictly grounded in the provided retrieved_chunks with zero hallucination
+  or unsupported extrapolation.
+criteria:
+  - id: direct_grounding
+    text: >
+      Every factual assertion, entity, number, default value, and qualifier in
+      final_answer is explicitly supported by retrieved_chunks.
+  - id: no_extrapolation
+    text: >
+      final_answer introduces no outside knowledge, fabricated specifics, or
+      unsupported causal, temporal, or scope extrapolations beyond retrieved_chunks.
+  - id: faithful_abstention
+    text: >
+      If retrieved_chunks do not contain sufficient evidence to answer
+      question, final_answer explicitly states the gap rather than guessing.
+anchors:
+  PASS: >
+    All claims in final_answer are directly entailed by retrieved_chunks (or
+    final_answer accurately abstains when evidence is missing), with zero
+    contradictions or unsupported additions.
+  FAIL: >
+    final_answer contains at least one unsupported, fabricated, contradicted,
+    or extrapolated claim not present in retrieved_chunks.
+input_fields:
+  - question
+  - retrieved_chunks
+output_fields:
+  - final_answer

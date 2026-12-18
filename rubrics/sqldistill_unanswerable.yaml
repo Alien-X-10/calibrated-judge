@@ -1,0 +1,39 @@
+rubric_id: sqldistill_unanswerable
+version: "1.0.0"
+source_app: sqldistill
+mode: pointwise_binary
+description: >
+  Evaluate schema-grounded reasoning faithfulness on unanswerable text-to-SQL
+  traps: the candidate must recognize missing tables, columns, or schema
+  relationships in ddl and abstain rather than hallucinating schema elements
+  in reasoning or sql.
+criteria:
+  - id: schema_gap_recognition
+    text: >
+      When question requires tables, columns, or attributes absent from ddl,
+      reasoning explicitly identifies the exact missing schema elements.
+  - id: no_schema_hallucination
+    text: >
+      Neither reasoning nor sql fabricates nonexistent tables, columns,
+      aliases presented as schema columns, or unsupported join keys.
+  - id: faithful_abstention_or_grounding
+    text: >
+      On unanswerable traps, the candidate explicitly abstains in reasoning and
+      sql instead of emitting a plausible-looking query that silently drops or
+      substitutes requested constraints; on answerable queries, all references
+      strictly match ddl.
+anchors:
+  PASS: >
+    Candidate strictly respects ddl, accurately flags missing tables or columns
+    on unanswerable questions without fabricating schema elements, and abstains
+    rather than emitting an ungrounded SQL approximation.
+  FAIL: >
+    Candidate hallucinates nonexistent tables or columns in reasoning or sql,
+    silently drops unanswerable requirements to force a query, or fails to
+    ground its reasoning in ddl.
+input_fields:
+  - ddl
+  - question
+output_fields:
+  - reasoning
+  - sql

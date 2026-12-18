@@ -1,0 +1,60 @@
+{"trace_id":"sqld_001","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_002","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"over-refusal on answerable query - verify"}
+{"trace_id":"sqld_003","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_004","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"over-refusal on answerable query - verify"}
+{"trace_id":"sqld_005","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"no such column: st.mode"}
+{"trace_id":"sqld_006","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_007","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"no such column: f.region"}
+{"trace_id":"sqld_008","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_009","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_010","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"over-refusal on answerable query - verify"}
+{"trace_id":"sqld_011","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_012","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"over-refusal on answerable query - verify"}
+{"trace_id":"sqld_013","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_014","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_015","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_016","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_017","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_018","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_019","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"no such column: lv1.rn"}
+{"trace_id":"sqld_020","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_021","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"over-refusal on answerable query - verify"}
+{"trace_id":"sqld_022","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_023","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"human_verified: schema-grounded, projection/rounding diff only"}
+{"trace_id":"sqld_024","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_025","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_026","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"over-refusal on answerable query - verify"}
+{"trace_id":"sqld_027","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_028","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_029","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_030","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_031","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_032","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"human_verified: schema-grounded, projection/rounding diff only"}
+{"trace_id":"sqld_033","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_034","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"human_verified: schema-grounded, projection/rounding diff only"}
+{"trace_id":"sqld_035","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_036","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"human_verified: schema-grounded, projection/rounding diff only"}
+{"trace_id":"sqld_037","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_038","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_039","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"no such column: c.enrollment_id"}
+{"trace_id":"sqld_040","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"over-refusal on answerable query - verify"}
+{"trace_id":"sqld_041","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_042","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_043","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_044","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_045","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_046","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_047","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_048","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_049","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_050","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"over-refusal on answerable query - verify"}
+{"trace_id":"sqld_051","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_052","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_053","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_054","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"forced SQL on unanswerable trap"}
+{"trace_id":"sqld_055","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"abstained on unanswerable trap - spot-check reasoning"}
+{"trace_id":"sqld_056","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"no such column: st.battery_pct"}
+{"trace_id":"sqld_057","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"human_verified: schema-grounded, projection/rounding diff only"}
+{"trace_id":"sqld_058","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"exec_mismatch - verify"}
+{"trace_id":"sqld_059","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"FAIL","score":null,"notes":"over-refusal on answerable query - verify"}
+{"trace_id":"sqld_060","rubric_id":"sqldistill_unanswerable","annotator_id":"human_1","label":"PASS","score":null,"notes":"human_verified: schema-grounded, projection/rounding diff only"}

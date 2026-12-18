@@ -1,0 +1,39 @@
+{
+  "calibration": {
+    "raw_pass_rate": 0.4666666666666667,
+    "calibrated_pass_rate": 0.43333333333333357,
+    "ci_low": 0.09657142857142881,
+    "ci_high": 0.7748344370860928,
+    "delta_se": 0.1581398050532143,
+    "tpr": 0.7692307692307693,
+    "tnr": 0.7647058823529411,
+    "youden_j": 0.5339366515837103,
+    "tp": 20,
+    "fn": 6,
+    "tn": 26,
+    "fp": 8,
+    "n_cal": 60,
+    "n_target": 60,
+    "unstable_boot_fraction": 0.0,
+    "warnings": []
+  },
+  "agreement": {
+    "metric": "cohens_kappa",
+    "value": 0.5291479820627802,
+    "ci_low": 0.2953020134228189,
+    "ci_high": 0.7321428571428572,
+    "n_units": 60,
+    "ci_level": 0.95,
+    "warnings": []
+  },
+  "alpha": {
+    "metric": "krippendorffs_alpha_nominal",
+    "value": 0.5325476992143658,
+    "ci_low": 0.3007083620542172,
+    "ci_high": 0.734375,
+    "n_units": 60,
+    "ci_level": 0.95,
+    "warnings": []
+  },
+  "position_bias": null
+}

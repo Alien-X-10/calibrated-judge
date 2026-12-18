@@ -1,0 +1,17 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+
+# Build and packaging
+dist/
+*.egg-info/
+
+# Local environment and runtime artifacts
+.env
+eval_cache.db*
+runs/
