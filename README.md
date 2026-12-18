@@ -56,6 +56,17 @@ To validate the framework end-to-end without circular synthetic labels, we evalu
    - However, `qwen/qwen3.8-27b` remained over-lenient on `unanswerable_ambiguous` traps (`FP = 2`) and answerable defects (`FP = 7`) while rejecting `5` valid abstentions (`FN = 5`, `TPR = 0.808`, `TNR = 0.735`, `κ = 0.533`), and local `ollama-qwen2.5-3b` scored `κ = 0.529` (`TPR = 0.769`, `TNR = 0.765`).
    - `cjudge gate` exited **`2` (`JUDGE_HEALTH_FAIL`)** on both Qwen runs (`κ < 0.600`), preventing deployment decisions from under-calibrated judges before inspecting app regression.
 
+### Out-of-Sample Calibration Sweep (n=240)
+
+To verify calibration stability under distribution shift without re-labeling, we generated and scored the remaining **240** out-of-sample `qwen2.5:3b` traces (`sqld_t001`–`sqld_t240`) from `holdout_eval.jsonl` using `gemini-3.5-flash-lite` while keeping the `n=60` calibration split untouched ([`results/sqldistill_cal_gemini_oos.json`](results/sqldistill_cal_gemini_oos.json), [`results/sqldistill_oos_benchmark.md`](results/sqldistill_oos_benchmark.md)).
+
+- **Class & Stratum Shift:** Calibration (`n=60`) is **50% / 50%** answerable/unanswerable (`10 simple_filter`, `10 multi_join_agg`, `10 cte_date_window`, `18 unanswerable_missing_col`, `12 unanswerable_ambiguous`), whereas the target sweep (`n=240`) shifts to **87.5% answerable / 12.5% unanswerable** (`50 simple_filter`, `80 multi_join_agg`, `80 cte_date_window`, `17 unanswerable_missing_col`, `13 unanswerable_ambiguous`).
+- **Measured Out-of-Sample Metrics (`gemini-3.5-flash-lite`):**
+  - `raw_pass_rate`: **`52.1%`** (`0.521`, `125/240`) → `calibrated_pass_rate`: **`41.3%`** (`0.413`), **95% bootstrap CI**: **`[18.9%, 60.0%]`**, **`delta`**: **`-10.8 pp`** (`delta_se = 0.098`), **`unstable_boot`**: **`0.000`** (`0.0%`).
+  - `quote_grounded`: **`99.6%`** (`239/240` target; `99.3%` combined `cal+target`), **p50 latency**: **`5001.4 ms`** (`18241.8 ms` p95), **tokens (in/out)**: **`239,412 / 30,269`** on target (`4671.0 ms` p50, `297,655 / 36,665` across combined `cal+target=300`).
+  - `cjudge gate` (`--baseline-pass-rate 0.50`, floor `0.450`): **exit `1` (`APP_REGRESSION`)** — judge health passed (`κ = 0.604`, `J = 0.620`), while calibrated pass rate (`0.413`) dropped below `0.450` (a naive raw gate at `52.1%` would have falsely passed).
+- **Post-Hoc SQLite Check & Statistical Note:** Deterministic read-only SQLite execution on the 240 student outputs showed `18/30` unanswerable abstentions and `97/210` certain answerable failures (`55` over-refusals + `42` SQLite errors; `113` valid SQLite executions with `3` strict `exec_match`). Note that Rogan-Gladen assumes **label shift** (constant `TPR = 0.885`, `TNR = 0.735` across splits), whereas the target split also experiences **stratum shift** toward harder `cte_date_window` and `multi_join_agg` queries; additionally, while `n_target=240` shrinks the CI width from `55.5 pp` to `41.1 pp`, the CI width remains anchored by `n_cal=60` uncertainty in `TPR` and `TNR`.
+
 Saved JSON/Markdown reports live in [`results/`](results/).
 
 ---

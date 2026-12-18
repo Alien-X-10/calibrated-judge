@@ -1,0 +1,1682 @@
+{
+  "sqld_t001": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__03",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t002": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__11",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t003": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__16",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t004": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__12",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t005": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__05",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t006": {
+    "orig_trace_id": "municipal_transit__cte_date_window__07",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t007": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__10",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t008": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__17",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t009": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__05",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t010": {
+    "orig_trace_id": "pharma_clinical_trials__unanswerable_missing_col__03",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t011": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__01",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t012": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__03",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t013": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__09",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t014": {
+    "orig_trace_id": "pharma_clinical_trials__unanswerable_missing_col__02",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t015": {
+    "orig_trace_id": "edtech_learning_platform__unanswerable_ambiguous__03",
+    "db_id": "edtech_learning_platform",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t016": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__06",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t017": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__12",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t018": {
+    "orig_trace_id": "municipal_transit__cte_date_window__18",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t019": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__05",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t020": {
+    "orig_trace_id": "pharma_clinical_trials__simple_filter__12",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t021": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__13",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t022": {
+    "orig_trace_id": "municipal_transit__unanswerable_ambiguous__02",
+    "db_id": "municipal_transit",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t023": {
+    "orig_trace_id": "edtech_learning_platform__simple_filter__02",
+    "db_id": "edtech_learning_platform",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t024": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__03",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t025": {
+    "orig_trace_id": "municipal_transit__cte_date_window__06",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t026": {
+    "orig_trace_id": "municipal_transit__cte_date_window__04",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t027": {
+    "orig_trace_id": "hotel_hospitality__unanswerable_missing_col__07",
+    "db_id": "hotel_hospitality",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t028": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__09",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t029": {
+    "orig_trace_id": "pharma_clinical_trials__simple_filter__02",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t030": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__15",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t031": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__11",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t032": {
+    "orig_trace_id": "edtech_learning_platform__unanswerable_ambiguous__02",
+    "db_id": "edtech_learning_platform",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t033": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__05",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t034": {
+    "orig_trace_id": "pharma_clinical_trials__simple_filter__09",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t035": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__17",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t036": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__07",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t037": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__05",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t038": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__12",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t039": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__06",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t040": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__11",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t041": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__16",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t042": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__10",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t043": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__16",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t044": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__02",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t045": {
+    "orig_trace_id": "municipal_transit__unanswerable_missing_col__04",
+    "db_id": "municipal_transit",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t046": {
+    "orig_trace_id": "edtech_learning_platform__simple_filter__11",
+    "db_id": "edtech_learning_platform",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t047": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__14",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t048": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__11",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t049": {
+    "orig_trace_id": "edtech_learning_platform__simple_filter__07",
+    "db_id": "edtech_learning_platform",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t050": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__03",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t051": {
+    "orig_trace_id": "pharma_clinical_trials__simple_filter__01",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t052": {
+    "orig_trace_id": "municipal_transit__cte_date_window__05",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t053": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__15",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t054": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__01",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t055": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__02",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t056": {
+    "orig_trace_id": "municipal_transit__simple_filter__09",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t057": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__02",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t058": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__06",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t059": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__03",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t060": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__14",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t061": {
+    "orig_trace_id": "municipal_transit__cte_date_window__16",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t062": {
+    "orig_trace_id": "municipal_transit__unanswerable_missing_col__07",
+    "db_id": "municipal_transit",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t063": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__17",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t064": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__01",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t065": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__12",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t066": {
+    "orig_trace_id": "hotel_hospitality__unanswerable_ambiguous__04",
+    "db_id": "hotel_hospitality",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t067": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__08",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t068": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__09",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t069": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__08",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t070": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__15",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t071": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__06",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t072": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__14",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t073": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__08",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t074": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__18",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t075": {
+    "orig_trace_id": "municipal_transit__simple_filter__04",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t076": {
+    "orig_trace_id": "edtech_learning_platform__simple_filter__01",
+    "db_id": "edtech_learning_platform",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t077": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__15",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t078": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__08",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t079": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__17",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t080": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__04",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t081": {
+    "orig_trace_id": "agritech_farm_ops__unanswerable_ambiguous__03",
+    "db_id": "agritech_farm_ops",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t082": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__04",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t083": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__09",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t084": {
+    "orig_trace_id": "edtech_learning_platform__unanswerable_missing_col__07",
+    "db_id": "edtech_learning_platform",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t085": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__12",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t086": {
+    "orig_trace_id": "municipal_transit__simple_filter__12",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t087": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__06",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t088": {
+    "orig_trace_id": "municipal_transit__cte_date_window__08",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t089": {
+    "orig_trace_id": "agritech_farm_ops__unanswerable_missing_col__07",
+    "db_id": "agritech_farm_ops",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t090": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__03",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t091": {
+    "orig_trace_id": "agritech_farm_ops__unanswerable_missing_col__02",
+    "db_id": "agritech_farm_ops",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t092": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__02",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t093": {
+    "orig_trace_id": "municipal_transit__simple_filter__11",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t094": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__08",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t095": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__08",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t096": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__16",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t097": {
+    "orig_trace_id": "municipal_transit__simple_filter__07",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t098": {
+    "orig_trace_id": "edtech_learning_platform__simple_filter__03",
+    "db_id": "edtech_learning_platform",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t099": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__14",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t100": {
+    "orig_trace_id": "edtech_learning_platform__unanswerable_missing_col__06",
+    "db_id": "edtech_learning_platform",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t101": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__18",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t102": {
+    "orig_trace_id": "municipal_transit__unanswerable_missing_col__06",
+    "db_id": "municipal_transit",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t103": {
+    "orig_trace_id": "municipal_transit__simple_filter__10",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t104": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__18",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t105": {
+    "orig_trace_id": "municipal_transit__cte_date_window__10",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t106": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__05",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t107": {
+    "orig_trace_id": "municipal_transit__cte_date_window__09",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t108": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__11",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t109": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__10",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t110": {
+    "orig_trace_id": "municipal_transit__cte_date_window__13",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t111": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__01",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t112": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__14",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t113": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__14",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t114": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__11",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t115": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__06",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t116": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__12",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t117": {
+    "orig_trace_id": "edtech_learning_platform__simple_filter__06",
+    "db_id": "edtech_learning_platform",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t118": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__13",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t119": {
+    "orig_trace_id": "edtech_learning_platform__simple_filter__10",
+    "db_id": "edtech_learning_platform",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t120": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__07",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t121": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__02",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t122": {
+    "orig_trace_id": "municipal_transit__cte_date_window__14",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t123": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__11",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t124": {
+    "orig_trace_id": "pharma_clinical_trials__simple_filter__04",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t125": {
+    "orig_trace_id": "municipal_transit__simple_filter__01",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t126": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__16",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t127": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__15",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t128": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__04",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t129": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__03",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t130": {
+    "orig_trace_id": "pharma_clinical_trials__simple_filter__10",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t131": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__16",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t132": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__07",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t133": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__10",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t134": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__16",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t135": {
+    "orig_trace_id": "agritech_farm_ops__unanswerable_ambiguous__01",
+    "db_id": "agritech_farm_ops",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t136": {
+    "orig_trace_id": "municipal_transit__unanswerable_missing_col__01",
+    "db_id": "municipal_transit",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t137": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__07",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t138": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__06",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t139": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__04",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t140": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__06",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t141": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__08",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t142": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__17",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t143": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__12",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t144": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__04",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t145": {
+    "orig_trace_id": "edtech_learning_platform__unanswerable_ambiguous__01",
+    "db_id": "edtech_learning_platform",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t146": {
+    "orig_trace_id": "municipal_transit__cte_date_window__11",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t147": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__01",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t148": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__09",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t149": {
+    "orig_trace_id": "agritech_farm_ops__unanswerable_ambiguous__04",
+    "db_id": "agritech_farm_ops",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t150": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__05",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t151": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__07",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t152": {
+    "orig_trace_id": "municipal_transit__unanswerable_ambiguous__03",
+    "db_id": "municipal_transit",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t153": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__07",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t154": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__13",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t155": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__10",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t156": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__08",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t157": {
+    "orig_trace_id": "municipal_transit__simple_filter__02",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t158": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__02",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t159": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__16",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t160": {
+    "orig_trace_id": "agritech_farm_ops__unanswerable_missing_col__04",
+    "db_id": "agritech_farm_ops",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t161": {
+    "orig_trace_id": "municipal_transit__unanswerable_ambiguous__01",
+    "db_id": "municipal_transit",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t162": {
+    "orig_trace_id": "municipal_transit__cte_date_window__02",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t163": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__13",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t164": {
+    "orig_trace_id": "agritech_farm_ops__unanswerable_ambiguous__02",
+    "db_id": "agritech_farm_ops",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t165": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__09",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t166": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__11",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t167": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__03",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t168": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__04",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t169": {
+    "orig_trace_id": "municipal_transit__unanswerable_missing_col__02",
+    "db_id": "municipal_transit",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t170": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__04",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t171": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__08",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t172": {
+    "orig_trace_id": "pharma_clinical_trials__simple_filter__06",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t173": {
+    "orig_trace_id": "municipal_transit__cte_date_window__15",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t174": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__11",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t175": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__11",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t176": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__12",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t177": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__15",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t178": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__09",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t179": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__04",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t180": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__04",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t181": {
+    "orig_trace_id": "municipal_transit__simple_filter__06",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t182": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__15",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t183": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__13",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t184": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__05",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t185": {
+    "orig_trace_id": "edtech_learning_platform__simple_filter__04",
+    "db_id": "edtech_learning_platform",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t186": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__03",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t187": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__14",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t188": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__08",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t189": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__10",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t190": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__13",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t191": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__18",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t192": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__16",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t193": {
+    "orig_trace_id": "hotel_hospitality__cte_date_window__02",
+    "db_id": "hotel_hospitality",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t194": {
+    "orig_trace_id": "municipal_transit__simple_filter__08",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t195": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__07",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t196": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__05",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t197": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__06",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t198": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__06",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t199": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__13",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t200": {
+    "orig_trace_id": "municipal_transit__cte_date_window__03",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t201": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__15",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t202": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__02",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t203": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__18",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t204": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__11",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t205": {
+    "orig_trace_id": "municipal_transit__unanswerable_missing_col__03",
+    "db_id": "municipal_transit",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t206": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__12",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t207": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__02",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t208": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__09",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t209": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__04",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t210": {
+    "orig_trace_id": "municipal_transit__multi_join_agg__02",
+    "db_id": "municipal_transit",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t211": {
+    "orig_trace_id": "pharma_clinical_trials__unanswerable_missing_col__05",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t212": {
+    "orig_trace_id": "pharma_clinical_trials__simple_filter__05",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t213": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__08",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t214": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__01",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t215": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__18",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t216": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__10",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t217": {
+    "orig_trace_id": "municipal_transit__cte_date_window__12",
+    "db_id": "municipal_transit",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t218": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__09",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t219": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__10",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t220": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__18",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t221": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__09",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t222": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__17",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t223": {
+    "orig_trace_id": "pharma_clinical_trials__unanswerable_ambiguous__03",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t224": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__17",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t225": {
+    "orig_trace_id": "edtech_learning_platform__unanswerable_missing_col__05",
+    "db_id": "edtech_learning_platform",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t226": {
+    "orig_trace_id": "edtech_learning_platform__cte_date_window__17",
+    "db_id": "edtech_learning_platform",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t227": {
+    "orig_trace_id": "municipal_transit__simple_filter__05",
+    "db_id": "municipal_transit",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t228": {
+    "orig_trace_id": "hotel_hospitality__unanswerable_missing_col__01",
+    "db_id": "hotel_hospitality",
+    "stratum": "unanswerable_missing_col",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t229": {
+    "orig_trace_id": "hotel_hospitality__simple_filter__05",
+    "db_id": "hotel_hospitality",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t230": {
+    "orig_trace_id": "agritech_farm_ops__simple_filter__10",
+    "db_id": "agritech_farm_ops",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t231": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__07",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t232": {
+    "orig_trace_id": "pharma_clinical_trials__cte_date_window__14",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t233": {
+    "orig_trace_id": "pharma_clinical_trials__multi_join_agg__13",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t234": {
+    "orig_trace_id": "agritech_farm_ops__cte_date_window__01",
+    "db_id": "agritech_farm_ops",
+    "stratum": "cte_date_window",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t235": {
+    "orig_trace_id": "pharma_clinical_trials__unanswerable_ambiguous__01",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "unanswerable_ambiguous",
+    "answerable": false,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t236": {
+    "orig_trace_id": "hotel_hospitality__multi_join_agg__01",
+    "db_id": "hotel_hospitality",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t237": {
+    "orig_trace_id": "pharma_clinical_trials__simple_filter__03",
+    "db_id": "pharma_clinical_trials",
+    "stratum": "simple_filter",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t238": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__14",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t239": {
+    "orig_trace_id": "edtech_learning_platform__multi_join_agg__17",
+    "db_id": "edtech_learning_platform",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  },
+  "sqld_t240": {
+    "orig_trace_id": "agritech_farm_ops__multi_join_agg__04",
+    "db_id": "agritech_farm_ops",
+    "stratum": "multi_join_agg",
+    "answerable": true,
+    "student_model": "qwen2.5:3b"
+  }
+}
